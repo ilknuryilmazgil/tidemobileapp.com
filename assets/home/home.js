@@ -89,7 +89,7 @@
         })
         .catch(function () {
           status.className = 'form-status err';
-          status.textContent = en ? 'Could not send. Please email tidemobile.contact@gmail.com.' : 'Gönderilemedi. Lütfen tidemobile.contact@gmail.com adresine yaz.';
+          status.textContent = en ? 'Could not send. Please email iletisim@tidetecnology.dev.' : 'Gönderilemedi. Lütfen iletisim@tidetecnology.dev adresine yaz.';
         })
         .then(function () { btn.disabled = false; });
     });

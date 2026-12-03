@@ -1,5 +1,6 @@
 (function () {
   var root = (document.currentScript && document.currentScript.src || '').replace(/assets\/site\.js.*$/, '');
+  var EN = document.documentElement.lang === 'en';
   var $ = function (s, c) { return (c || document).querySelector(s); };
   var $$ = function (s, c) { return Array.prototype.slice.call((c || document).querySelectorAll(s)); };
   function store(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } }
@@ -24,14 +25,14 @@
     var n = norm(q).trim();
     var list = (index || []).filter(function (x) { return !n || norm(x.t + ' ' + x.d).indexOf(n) > -1; }).slice(0, 12);
     out.innerHTML = '';
-    if (!list.length) { out.innerHTML = '<p style="padding:10px;font-size:.88rem">Sonuç bulunamadı. Farklı bir kelime dene.</p>'; return; }
+    if (!list.length) { out.innerHTML = '<p style="padding:10px;font-size:.88rem">' + (EN ? 'No results found. Try a different word.' : 'Sonuç bulunamadı. Farklı bir kelime dene.') + '</p>'; return; }
     list.forEach(function (x) { var a = document.createElement('a'); a.href = root + x.u; var b = document.createElement('b'); b.textContent = x.t; var s = document.createElement('small'); s.textContent = x.d; a.appendChild(b); a.appendChild(s); out.appendChild(a); });
   }
   function setSearch(open) {
     if (!layer) return;
     layer.classList.toggle('open', open); layer.setAttribute('aria-hidden', open ? 'false' : 'true');
     if (open) {
-      if (!index) fetch(root + 'assets/search.json').then(function (r) { return r.json(); }).then(function (d) { index = d; render(input.value); }).catch(function () { index = []; });
+      if (!index) fetch(root + (EN ? 'assets/search-en.json' : 'assets/search.json')).then(function (r) { return r.json(); }).then(function (d) { index = d; render(input.value); }).catch(function () { index = []; });
       setTimeout(function () { input && input.focus(); }, 30);
     }
   }
@@ -48,7 +49,7 @@
     var apply = function () {
       var shown = 0;
       $$('.jcard', jgrid).forEach(function (c) { var ok = (theme === 'all' || c.dataset.theme === theme) && (days === 'all' || c.dataset.days === days); c.hidden = !ok; if (ok) shown++; });
-      var cnt = $('#jcount'); if (cnt) cnt.textContent = shown + ' yolculuk';
+      var cnt = $('#jcount'); if (cnt) cnt.textContent = shown + (EN ? (shown === 1 ? ' journey' : ' journeys') : ' yolculuk');
       $$('.theme').forEach(function (t) { t.classList.toggle('active', t.dataset.theme === theme); });
       $$('.filter-bar .chip').forEach(function (ch) { ch.classList.toggle('on', ch.dataset.days === days); });
     };
@@ -101,9 +102,9 @@
       .then(function (r) {
         if (r.j && r.j.ok) { form.reset(); say('Mesajın bize ulaştı, teşekkürler! En kısa sürede e-posta ile dönüş yapacağız. 🐱', true); }
         else if (r.s === 429) say('Kısa sürede çok fazla mesaj gönderildi. Biraz sonra tekrar dener misin?');
-        else say('Mesaj gönderilemedi. Bilgileri kontrol edip tekrar dene ya da tidemobile.contact@gmail.com adresine yaz.');
+        else say('Mesaj gönderilemedi. Bilgileri kontrol edip tekrar dene ya da iletisim@tidetecnology.dev adresine yaz.');
       })
-      .catch(function () { say('Bağlantı sorunu oluştu. Tekrar dene ya da tidemobile.contact@gmail.com adresine yaz.'); })
+      .catch(function () { say('Bağlantı sorunu oluştu. Tekrar dene ya da iletisim@tidetecnology.dev adresine yaz.'); })
       .then(function () { btn.disabled = false; btn.innerHTML = label; });
   });
 
