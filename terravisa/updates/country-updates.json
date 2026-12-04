@@ -1,0 +1,5 @@
+{
+  "version": 1,
+  "note": "TerraVisa Ülke Bildirimleri. Yalnızca resmî kaynağı okunup doğrulanmış kayıtlar eklenir. Şema: id, country (ISO-2), passports (boş = tüm pasaportlar), date, urgent, title {tr,en}, summary {tr,en}, source {name,url (https, resmî)}, checked. Uygulama: src/services/countryUpdates.ts",
+  "updates": []
+}
