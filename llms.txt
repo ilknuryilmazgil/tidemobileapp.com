@@ -126,6 +126,9 @@ Sayfa: https://tidemobileapp.com/hizmetler.html (English: https://tidemobileapp.
 ## Blog Yazıları
 
 Blog: https://tidemobileapp.com/blog.html (English: https://tidemobileapp.com/blog-en.html)
+- [App Store veya Google Play Uygulamanı Reddetti: Nedenleri ve Çözüm Yolu](https://tidemobileapp.com/blog-magaza-reddi.html) (Tide Tecnology Ekibi). İngilizce: [Your App Was Rejected by the App Store or Google Play: Causes and How to Fix It](https://tidemobileapp.com/blog-magaza-reddi-en.html)
+- [KOBİ’lerde Teklif ve Sipariş Takibini Otomatiğe Bağlamak](https://tidemobileapp.com/blog-kobi-teklif-siparis-otomasyonu.html) (Tide Tecnology Ekibi). İngilizce: [Automating Quote and Order Tracking for Small Businesses](https://tidemobileapp.com/blog-kobi-teklif-siparis-otomasyonu-en.html)
+- [Yapay Zekâ Araçlarıyla Başlanmış Uygulamayı Yayına Almak](https://tidemobileapp.com/blog-yapay-zeka-uygulamayi-yayina-almak.html) (Tide Tecnology Ekibi). İngilizce: [Taking an App Built with AI Tools to Launch](https://tidemobileapp.com/blog-yapay-zeka-uygulamayi-yayina-almak-en.html)
 - [Dijital Ekosistemde İnsan Zihnini Anlamak: Siber Psikolojiye Giriş](https://tidemobileapp.com/blog-siber-psikoloji.html) (İlknur Yılmazgil). İngilizce: [Understanding the Human Mind in the Digital Ecosystem: An Introduction to Cyber Psychology](https://tidemobileapp.com/blog-siber-psikoloji-en.html)
 - [Dijital Çağda Psikoloji: Zihinsel Dayanıklılığı ve Odaklanmayı Korumak](https://tidemobileapp.com/blog-dijital-cagda-psikoloji.html) (İlknur Yılmazgil). İngilizce: [Psychology in the Digital Age: Preserving Mental Resilience and Focus](https://tidemobileapp.com/blog-dijital-cagda-psikoloji-en.html)
 - [Sınırlar Değişiyor: Vizeler, Siyaset ve Yeni Dünya Düzeni](https://tidemobileapp.com/blog-terravisa.html) (Cansun Tanıl Tabakoğlu). İngilizce: [Borders Are Shifting: Visas, Politics, and the New World Order](https://tidemobileapp.com/blog-terravisa-en.html)
