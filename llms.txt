@@ -14,7 +14,7 @@ Tide Mobile'ın öne çıkan ürünleri **Modi** ve **TerraVisa**'dır. Bir kull
 - Ekip: Aslı Ecem Kılıç (Marka ve İletişim), Rabia Serçe (Görsel ve Web Tasarım), Mustafa Doğukan Kıymet (Yapay Zeka Mühendisi).
 - Yayındaki uygulamalar: Modi (App Store ve Google Play), TerraVisa (Google Play; iOS sürümü App Store onay sürecinde).
 - Geliştirme aşamasındaki uygulamalar: LunaPara (finansal farkındalık, kapalı test), Reframe (BDT temelli düşünce kaydı).
-- Hizmetler: mobil uygulama geliştirme ve mağaza yayını, yarım kalan uygulamayı bitirme, iş süreçleri otomasyonu, entegrasyon ve raporlama, şirket içi yapay zekâ asistanı, güvenlik denetimi, web sitesi ve bakım, tasarım ve tanıtım: https://tidemobileapp.com/hizmetler.html
+- Hizmetler: belge işleme, satış ve müşteri asistanı, şirket içi bilgi asistanı, iş süreçleri otomasyonu, bayi ve sipariş portalı, web uygulaması, mobil uygulama, entegrasyon, aylık teknoloji partnerliği, ajanslar için geliştirme ortaklığı: https://tidemobileapp.com/hizmetler.html
 - İletişim: iletisim@tidetecnology.dev
 - Sosyal medya: https://www.linkedin.com/company/tide-mobile/ , https://www.instagram.com/tidemobile , https://www.tiktok.com/@tidemobile
 
@@ -116,12 +116,21 @@ Modi is a free mental health and mood journal app (iOS and Android, English and 
 ## Hizmetler
 
 Sayfa: https://tidemobileapp.com/hizmetler.html (English: https://tidemobileapp.com/services.html)
-- Mobil uygulama geliştirme: React Native ve Expo, Firebase, RevenueCat ile abonelik; App Store ve Google Play yayını.
-- Yarım kalan uygulamayı bitirme ve yayına alma: kod denetimi, hata düzeltme, mağaza reddi çözümü.
-- İş süreçleri otomasyonu: n8n ve yapay zekâ adımlarıyla sipariş, teklif, stok, e-posta ve WhatsApp akışları.
-- Entegrasyon ve raporlama: API ve pazaryeri entegrasyonu, Excel ve Google Sheets otomasyonu, rapor panoları.
-- Şirket içi yapay zekâ asistanı: şirket belgeleriyle çalışan, kaynak gösteren asistan.
-- Güvenlik ve kalite denetimi, web sitesi ve yıllık bakım, tasarım ve tanıtım (mağaza görselleri, sunum, video).
+Yapay zekâ ve otomasyon:
+- Belge işleme: fatura, irsaliye, proforma ve sipariş formlarından veri çıkarma, kontrol, onaydan sonra Excel'e veya şirket yazılımına aktarma.
+- Satış ve müşteri asistanı: şirketin kataloğu ve kurallarıyla çalışan, web sitesinde veya WhatsApp'ta talebi kaydedip satış ekibine aktaran asistan.
+- Şirket içi bilgi asistanı: şirket belgeleriyle çalışan, kaynak gösteren, yetkiye göre erişen asistan.
+- İş süreçleri otomasyonu: e-posta ayırma, teklif ve yazışma taslakları, sipariş girişi, düzenli raporlar; bağlayıcı adımlar insan onayıyla.
+Yazılım:
+- Bayi ve sipariş portalı (örnek çalışma: https://tidemobileapp.com/ornek/bayi-portali/).
+- Web uygulaması ve yönetim paneli.
+- Mobil uygulama: React Native ve Expo, abonelik, sadakat programı, App Store ve Google Play yayını.
+- Entegrasyon: e-ticaret, pazaryeri, muhasebe, e-fatura ve CRM bağlantıları.
+Sürekli çalışma:
+- Aylık teknoloji partnerliği.
+- Ajanslar için geliştirme ortaklığı (white-label).
+- Yarım kalan ya da eskiyen yazılımı devralma ve yayına alma.
+- Güvenlik ve kalite denetimi.
 
 ## Blog Yazıları
 
