@@ -57,7 +57,7 @@ window.I18N = {
     to: 'Alıcı', subject: 'Konu', noMail: 'Henüz e-posta yok.', none: 'Kayıt yok.',
     mailNewMaker: 'Yeni sipariş: {no} ({d})', mailNewDealer: 'Siparişiniz alındı: {no}', mailStatus: 'Sipariş {no}: {s}',
     mailBodyNew: '{d} bayisinden {n} kalem, {t} tutarında yeni sipariş geldi.', mailBodyDealer: '{no} numaralı siparişiniz alındı. Toplam {t}. Durumu portaldan izleyebilirsiniz.', mailBodyStatus: '{no} numaralı siparişinizin durumu: {s}.',
-    footer: 'Tide Tecnology örnek çalışması. Ürünler, bayiler ve fiyatlar örnektir.'
+    footer: 'Tide Technology örnek çalışması. Ürünler, bayiler ve fiyatlar örnektir.'
   },
   en: {
     demo: 'Demo running on sample data. In a real setup e-mails are actually sent; here they are shown on the "Outgoing e-mails" page.',
@@ -78,6 +78,6 @@ window.I18N = {
     to: 'To', subject: 'Subject', noMail: 'No e-mails yet.', none: 'No records.',
     mailNewMaker: 'New order: {no} ({d})', mailNewDealer: 'Order received: {no}', mailStatus: 'Order {no}: {s}',
     mailBodyNew: 'New order from {d}: {n} lines, {t}.', mailBodyDealer: 'Your order {no} has been received. Total {t}. You can track it on the portal.', mailBodyStatus: 'Status of your order {no}: {s}.',
-    footer: 'A Tide Tecnology sample project. Products, dealers and prices are examples.'
+    footer: 'A Tide Technology sample project. Products, dealers and prices are examples.'
   }
 };

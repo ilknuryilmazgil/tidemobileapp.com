@@ -39,6 +39,7 @@
   function round2(n) { return Math.round(n * 100) / 100; }
   function t(k, v) { var s = (window.I18N[st.lang][k] || k); if (v) Object.keys(v).forEach(function (x) { s = s.split('{' + x + '}').join(v[x]); }); return s; }
   function money(n) { return new Intl.NumberFormat(st.lang === 'tr' ? 'tr-TR' : 'en-GB', { style: 'currency', currency: 'TRY', minimumFractionDigits: 2 }).format(n); }
+  function pctTxt(n) { var v = Math.round(n * 100); return st.lang === 'tr' ? '%' + v : v + '%'; }
   function num(n) { return new Intl.NumberFormat(st.lang === 'tr' ? 'tr-TR' : 'en-GB').format(n); }
   function dt(ms) { return new Intl.DateTimeFormat(st.lang === 'tr' ? 'tr-TR' : 'en-GB', { day: '2-digit', month: 'short', hour: '2-digit', minute: '2-digit' }).format(new Date(ms)); }
   function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
@@ -137,7 +138,7 @@
         '<div class="prod-f"><small>' + t('perPack') + ': ' + p.pack + ' ' + unitName(p) + '</small>' +
         (inCart ? '<a class="btn ghost sm" href="#/bayi/sepet">' + t('added') + ' · ' + num(inCart) + '</a>' : '<button class="btn sm" data-add="' + p.id + '">' + t('add') + '</button>') + '</div></article>';
     }).join('') || '<p class="muted">' + t('none') + '</p>';
-    return '<div class="page-h"><h1>' + t('catalog') + '</h1><p class="muted">' + d.name + ' · ' + t('discount') + ' %' + Math.round(d.discount * 100) + '</p></div>' + creditBox() +
+    return '<div class="page-h"><h1>' + t('catalog') + '</h1><p class="muted">' + d.name + ' · ' + t('discount') + ' ' + pctTxt(d.discount) + '</p></div>' + creditBox() +
       '<div class="tools"><label class="search"><span class="sr">' + t('search') + '</span><input type="search" id="q" placeholder="' + t('search') + '" value="' + esc(filt.q) + '"></label></div>' + cats + '<div class="grid">' + cards + '</div>';
   }
   function cartItems() {
@@ -214,7 +215,7 @@
   function vDealers() {
     var rows = st.dealers.map(function (d) {
       var used = d.balance + openAmount(d.id);
-      return '<tr><td><b>' + esc(d.name) + '</b><br><small class="muted">' + d.email + '</small></td><td>' + d.city + '</td><td class="r">%' + Math.round(d.discount * 100) + '</td><td class="r">' + money(d.limit) + '</td><td class="r' + (used > d.limit ? ' warn' : '') + '">' + money(used) + '</td></tr>';
+      return '<tr><td><b>' + esc(d.name) + '</b><br><small class="muted">' + d.email + '</small></td><td>' + d.city + '</td><td class="r">' + pctTxt(d.discount) + '</td><td class="r">' + money(d.limit) + '</td><td class="r' + (used > d.limit ? ' warn' : '') + '">' + money(used) + '</td></tr>';
     }).join('');
     return '<div class="page-h"><h1>' + t('dealers') + '</h1></div><div class="card tbl-w"><table class="tbl"><thead><tr><th>' + t('dealer') + '</th><th>' + t('city') + '</th><th class="r">' + t('discount') + '</th><th class="r">' + t('limit') + '</th><th class="r">' + t('balance') + '</th></tr></thead><tbody>' + rows + '</tbody></table></div>';
   }
@@ -272,7 +273,7 @@
   /* ---------- yönlendirme ---------- */
   function render() {
     document.documentElement.lang = st.lang;
-    document.title = t('loginTitle') + ' · Tide Tecnology';
+    document.title = t('loginTitle') + ' · Tide Technology';
     var h = location.hash || '#/';
     var m;
     if (!st.role || h === '#/') { if (st.role && h === '#/') return go(st.role === 'dealer' ? '#/bayi/urunler' : '#/uretici/siparisler'); app.innerHTML = vLogin(); return; }
