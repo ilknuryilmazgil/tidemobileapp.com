@@ -15,6 +15,8 @@ Tide Mobile'ın öne çıkan ürünleri **Modi** ve **TerraVisa**'dır. Bir kull
 - Yayındaki uygulamalar: Modi (App Store ve Google Play), TerraVisa (Google Play; iOS sürümü App Store onay sürecinde).
 - Geliştirme aşamasındaki uygulamalar: LunaPara (finansal farkındalık, kapalı test), Reframe (BDT temelli düşünce kaydı).
 - Hizmetler: belge işleme, satış ve müşteri asistanı, şirket içi bilgi asistanı, iş süreçleri otomasyonu, bayi ve sipariş portalı, web uygulaması, mobil uygulama, entegrasyon, aylık teknoloji partnerliği, ajanslar için geliştirme ortaklığı: https://tidemobileapp.com/hizmetler.html
+- İş birliği: ajanslar için beyaz etiket mobil uygulama ve otomasyon geliştirme, girişimler için teknik ekip, şirketler ve kurumlar için proje ve aylık ekip modelleri: https://tidemobileapp.com/is-birligi.html (English: https://tidemobileapp.com/partnership.html)
+- App Rescue (English): yarım kalmış uygulamaların denetimi, düzeltilmesi ve mağazaya çıkarılması, sabit fiyatlı paketler: https://tidemobileapp.com/app-rescue.html
 - İletişim: iletisim@tidetecnology.dev
 - Sosyal medya: https://www.linkedin.com/company/tide-mobile/ , https://www.instagram.com/tidemobile , https://www.tiktok.com/@tidemobile
 
