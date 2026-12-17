@@ -139,6 +139,7 @@ Sürekli çalışma:
 ## Blog Yazıları
 
 Blog: https://tidemobileapp.com/blog.html (English: https://tidemobileapp.com/blog-en.html)
+- [Nisan 2027: iOS Uygulamanız iOS 27 SDK ile Derlenmeli. Şimdi Ne Yapmalısınız?](https://tidemobileapp.com/blog-ios-27-sdk-nisan-2027.html) (Tide Technology Ekibi). İngilizce: [April 2027: Your iOS App Must Be Built with the iOS 27 SDK. What to Do Now](https://tidemobileapp.com/blog-ios-27-sdk-nisan-2027-en.html)
 - [App Store veya Google Play Uygulamanı Reddetti: Nedenleri ve Çözüm Yolu](https://tidemobileapp.com/blog-magaza-reddi.html) (Tide Technology Ekibi). İngilizce: [Your App Was Rejected by the App Store or Google Play: Causes and How to Fix It](https://tidemobileapp.com/blog-magaza-reddi-en.html)
 - [KOBİ’lerde Teklif ve Sipariş Takibini Otomatiğe Bağlamak](https://tidemobileapp.com/blog-kobi-teklif-siparis-otomasyonu.html) (Tide Technology Ekibi). İngilizce: [Automating Quote and Order Tracking for Small Businesses](https://tidemobileapp.com/blog-kobi-teklif-siparis-otomasyonu-en.html)
 - [Yapay Zekâ Araçlarıyla Başlanmış Uygulamayı Yayına Almak](https://tidemobileapp.com/blog-yapay-zeka-uygulamayi-yayina-almak.html) (Tide Technology Ekibi). İngilizce: [Taking an App Built with AI Tools to Launch](https://tidemobileapp.com/blog-yapay-zeka-uygulamayi-yayina-almak-en.html)
