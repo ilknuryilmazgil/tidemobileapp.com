@@ -449,3 +449,27 @@ a.c-line:hover{color:var(--teal-d)}
   html{scroll-behavior:auto}
   .reveal{opacity:1;transform:none}
 }
+
+/* SYNORA kuluçka bölümü */
+.syn-wrap{padding:40px 0 20px}
+.syn{position:relative;overflow:hidden;max-width:1440px;margin:0 auto;border-radius:30px;display:grid;grid-template-columns:1fr minmax(0,.92fr);gap:56px;align-items:center;padding:70px max(28px,calc((100% - 1176px)/2));color:#e9dcc2;background:
+  radial-gradient(620px 420px at 88% 40%,rgba(101,187,182,.16),transparent 62%),
+  radial-gradient(520px 320px at 0% 100%,rgba(50,154,161,.14),transparent 60%),
+  linear-gradient(135deg,#0c2533 0%,#123446 50%,#173f52 100%);box-shadow:0 40px 80px -50px rgba(16,48,63,.85)}
+.syn .label{color:#9fd6cf}
+.syn-brand{display:flex;align-items:center;gap:18px;margin:4px 0 26px}
+.syn-brand img:first-child{width:46px;height:auto}
+.syn-brand img:last-child{width:150px;height:auto}
+.syn .h2{color:#f6eddc;margin-bottom:18px}
+.syn .h2 em{color:#9fd6cf}
+.syn-lead{max-width:470px;color:rgba(233,220,194,.82);margin-bottom:30px}
+.syn-points{list-style:none;margin:0 0 34px;padding:0;max-width:470px;border-top:1px solid rgba(233,220,194,.16)}
+.syn-points li{display:grid;grid-template-columns:42px 1fr;gap:6px;padding:16px 0;border-bottom:1px solid rgba(233,220,194,.16)}
+.syn-points span{font-family:var(--f-head);font-size:.74rem;font-weight:600;letter-spacing:.16em;color:#65bbb6;padding-top:3px}
+.syn-points b{display:block;font-family:var(--f-head);font-weight:500;font-size:1.02rem;color:#f6eddc;margin-bottom:2px}
+.syn-points p{font-size:.92rem;color:rgba(233,220,194,.7);margin:0}
+.syn-figure{margin:0;align-self:stretch;display:flex;flex-direction:column}
+.syn-figure img{display:block;width:100%;height:100%;max-height:600px;object-fit:cover;object-position:40% 50%;border-radius:22px;box-shadow:0 0 0 1px rgba(233,220,194,.08),0 40px 70px -40px rgba(0,0,0,.7)}
+.syn-figure figcaption{margin-top:14px;font-size:.78rem;color:rgba(233,220,194,.55);padding-left:4px}
+@media (max-width:1040px){.syn{grid-template-columns:1fr;gap:40px;padding:56px 28px}.syn-figure img{max-height:520px}}
+@media (max-width:760px){.syn-wrap{padding:24px 0 0}.syn{padding:42px 22px 30px;border-radius:24px}.syn-figure img{aspect-ratio:4/4.4;max-height:none}}
