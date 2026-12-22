@@ -1,0 +1,708 @@
+{
+ "version": "2026-12-22",
+ "maxAgeDays": 90,
+ "insuranceMinEur": 30000,
+ "passportMonthsAfter": 3,
+ "passportMaxYears": 10,
+ "statementMonths": 3,
+ "sources": {
+  "insurance": {
+   "label": {
+    "tr": "Vize Kodu, madde 15",
+    "en": "Visa Code, Article 15"
+   },
+   "url": "https://eur-lex.europa.eu/eli/reg/2009/810/oj",
+   "checked": "2026-12-22"
+  },
+  "passport": {
+   "label": {
+    "tr": "Vize Kodu, madde 12",
+    "en": "Visa Code, Article 12"
+   },
+   "url": "https://eur-lex.europa.eu/eli/reg/2009/810/oj",
+   "checked": "2026-12-22"
+  },
+  "stay": {
+   "label": {
+    "tr": "Avrupa Komisyonu",
+    "en": "European Commission"
+   },
+   "url": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en",
+   "checked": "2026-12-22"
+  },
+  "docsTR": {
+   "label": {
+    "tr": "AB belge listesi, Türkiye",
+    "en": "EU document list, Türkiye"
+   },
+   "url": "https://mzv.gov.cz/public/e3/a2/fb/4835381_2943202_Turecko_EN.PDF",
+   "checked": "2026-12-22"
+  }
+ },
+ "common": [
+  {
+   "k": "pasaport",
+   "name": {
+    "tr": "Pasaport",
+    "en": "Passport"
+   },
+   "note": {
+    "tr": "son 10 yılda verilmiş, 2 boş sayfalı",
+    "en": "issued in the last 10 years, 2 blank pages"
+   }
+  },
+  {
+   "k": "form",
+   "name": {
+    "tr": "Başvuru formu",
+    "en": "Application form"
+   }
+  },
+  {
+   "k": "foto",
+   "name": {
+    "tr": "Fotoğraf",
+    "en": "Photo"
+   },
+   "note": {
+    "tr": "ICAO ölçülerinde",
+    "en": "to ICAO standards"
+   }
+  },
+  {
+   "k": "sigorta",
+   "name": {
+    "tr": "Seyahat sağlık sigortası",
+    "en": "Travel medical insurance"
+   },
+   "note": {
+    "tr": "en az 30.000 euro, kalışın tamamı",
+    "en": "at least €30,000, for the whole stay"
+   }
+  },
+  {
+   "k": "ulasim",
+   "name": {
+    "tr": "Ulaşım",
+    "en": "Transport"
+   },
+   "note": {
+    "tr": "uçuş rezervasyonu veya gezi planı",
+    "en": "flight reservation or travel itinerary"
+   }
+  },
+  {
+   "k": "konaklama",
+   "name": {
+    "tr": "Konaklama",
+    "en": "Accommodation"
+   },
+   "note": {
+    "tr": "otel rezervasyonu veya kalınacak yer",
+    "en": "hotel booking or other proof of where you stay"
+   }
+  },
+  {
+   "k": "nufus",
+   "name": {
+    "tr": "Tam tekmil nüfus kayıt örneği",
+    "en": "Full civil registry extract"
+   }
+  },
+  {
+   "k": "hesap",
+   "name": {
+    "tr": "Banka hesap dökümü",
+    "en": "Bank statement"
+   },
+   "note": {
+    "tr": "son 3 ay, düzenli gelir görünmeli",
+    "en": "last 3 months, showing regular income"
+   }
+  },
+  {
+   "k": "gelir",
+   "name": {
+    "tr": "Düzenli gelir belgesi",
+    "en": "Proof of regular income"
+   },
+   "note": {
+    "tr": "örneğin son 3 ayın bordrosu",
+    "en": "for example payslips for the last 3 months"
+   }
+  }
+ ],
+ "jobs": {
+  "calisan": {
+   "name": {
+    "tr": "Çalışan",
+    "en": "Employee"
+   },
+   "docs": [
+    {
+     "k": "isyazi",
+     "name": {
+      "tr": "İşveren yazısı",
+      "en": "Employer letter"
+     },
+     "note": {
+      "tr": "izin onayı",
+      "en": "leave approval"
+     },
+     "must": [
+      {
+       "tr": "hangi konsolosluğa yazıldığı",
+       "en": "the consulate it is addressed to"
+      },
+      {
+       "tr": "çalışanın adı ve pasaport numarası",
+       "en": "the employee’s name and passport number"
+      },
+      {
+       "tr": "işe başlama tarihi ve görevi",
+       "en": "start date and job title"
+      },
+      {
+       "tr": "iznin süresi, ücretli mi ücretsiz mi",
+       "en": "length of leave, paid or unpaid"
+      },
+      {
+       "tr": "işverenin iletişim bilgisi",
+       "en": "the employer’s contact details"
+      },
+      {
+       "tr": "imzalayanın adı ve görevi",
+       "en": "name and position of the person signing"
+      }
+     ]
+    },
+    {
+     "k": "sgk",
+     "name": {
+      "tr": "SGK belgeleri",
+      "en": "Social security (SGK) records"
+     },
+     "note": {
+      "tr": "işe giriş bildirgesi ile tescil ve hizmet dökümü, karekodu okunmalı",
+      "en": "statement of employment plus registration and service record, with a readable QR code"
+     }
+    }
+   ]
+  },
+  "sahip": {
+   "name": {
+    "tr": "Şirket sahibi",
+    "en": "Company owner"
+   },
+   "docs": [
+    {
+     "k": "oda",
+     "name": {
+      "tr": "Ticaret odası kaydı",
+      "en": "Chamber of commerce registration"
+     },
+     "note": {
+      "tr": "ticaret sicil gazetesi örneğiyle",
+      "en": "with a copy of the trade register bulletin"
+     }
+    },
+    {
+     "k": "vergi",
+     "name": {
+      "tr": "Vergi ödeme belgesi",
+      "en": "Statement of taxes paid"
+     }
+    },
+    {
+     "k": "faaliyet",
+     "name": {
+      "tr": "Faaliyet belgesi",
+      "en": "Company activity certificate"
+     }
+    }
+   ]
+  },
+  "ciftci": {
+   "name": {
+    "tr": "Çiftçi",
+    "en": "Farmer"
+   },
+   "docs": [
+    {
+     "k": "ciftci",
+     "name": {
+      "tr": "Çiftçi belgesi",
+      "en": "Farmer certificate"
+     },
+     "note": {
+      "tr": "ziraat odasından",
+      "en": "from a chamber of agriculture"
+     }
+    }
+   ]
+  },
+  "universite": {
+   "name": {
+    "tr": "Üniversite öğrencisi",
+    "en": "University student"
+   },
+   "docs": [
+    {
+     "k": "yok",
+     "name": {
+      "tr": "YÖK öğrenci belgesi",
+      "en": "YÖK student certificate"
+     },
+     "note": {
+      "tr": "karekodu okunmalı",
+      "en": "with a readable QR code"
+     }
+    }
+   ]
+  },
+  "ogrenci": {
+   "name": {
+    "tr": "Diğer öğrenci",
+    "en": "Other student"
+   },
+   "docs": [
+    {
+     "k": "okul",
+     "name": {
+      "tr": "Öğrenci belgesi",
+      "en": "Student certificate"
+     }
+    }
+   ]
+  },
+  "emekli": {
+   "name": {
+    "tr": "Emekli",
+    "en": "Retired"
+   },
+   "docs": [
+    {
+     "k": "emekli",
+     "name": {
+      "tr": "Emekli cüzdanı",
+      "en": "Pensioner booklet"
+     }
+    }
+   ]
+  },
+  "tir": {
+   "name": {
+    "tr": "Tır şoförü",
+    "en": "Truck driver"
+   },
+   "docs": [
+    {
+     "k": "garanti",
+     "name": {
+      "tr": "İşveren garanti yazısı",
+      "en": "Employer guarantee letter"
+     }
+    },
+    {
+     "k": "soforler",
+     "name": {
+      "tr": "Şirketin şoför listesi",
+      "en": "Company driver list"
+     },
+     "note": {
+      "tr": "geçerli Schengen vizeleriyle",
+      "en": "with their valid Schengen visas"
+     }
+    },
+    {
+     "k": "sgk",
+     "name": {
+      "tr": "SGK belgeleri",
+      "en": "Social security (SGK) records"
+     },
+     "note": {
+      "tr": "işe giriş bildirgesi ile tescil ve hizmet dökümü, karekodu okunmalı",
+      "en": "statement of employment plus registration and service record, with a readable QR code"
+     }
+    },
+    {
+     "k": "sicil",
+     "name": {
+      "tr": "Ticaret sicil kaydı",
+      "en": "Company register extract"
+     }
+    },
+    {
+     "k": "c2",
+     "name": {
+      "tr": "C2 yetki belgesi",
+      "en": "C2 certificate"
+     },
+     "note": {
+      "tr": "taşıt belgesiyle, ya da C2 sahibi şirketle sözleşme",
+      "en": "with vehicle document, or a contract with a C2 holder"
+     }
+    },
+    {
+     "k": "src",
+     "name": {
+      "tr": "Ehliyet ve SRC 3",
+      "en": "Driving licence and SRC 3"
+     },
+     "note": {
+      "tr": "karekodu okunmalı",
+      "en": "with a readable QR code"
+     }
+    },
+    {
+     "k": "cmr",
+     "name": {
+      "tr": "Son 3 taşımanın CMR ve T1 veya T2 belgesi",
+      "en": "CMR and T1 or T2 for the last 3 transports"
+     },
+     "note": {
+      "tr": "6 aydan eski olmamalı",
+      "en": "not older than 6 months"
+     }
+    },
+    {
+     "k": "firma",
+     "name": {
+      "tr": "Karşı firmanın daveti",
+      "en": "Invitation from the partner company"
+     },
+     "note": {
+      "tr": "veya iş ortaklığı belgesi",
+      "en": "or business partnership certificate"
+     }
+    }
+   ]
+  },
+  "diger": {
+   "name": {
+    "tr": "Çalışmıyor",
+    "en": "Not working"
+   },
+   "docs": []
+  }
+ },
+ "purposes": {
+  "turizm": {
+   "name": {
+    "tr": "Turistik gezi",
+    "en": "Tourism"
+   },
+   "docs": []
+  },
+  "aile": {
+   "name": {
+    "tr": "Aile veya arkadaş ziyareti",
+    "en": "Family or friends"
+   },
+   "docs": [
+    {
+     "k": "davet",
+     "name": {
+      "tr": "Davet mektubu",
+      "en": "Invitation letter"
+     },
+     "optional": true,
+     "must": [
+      {
+       "tr": "kalış süresi",
+       "en": "length of the stay"
+      },
+      {
+       "tr": "davet edenle yakınlığı",
+       "en": "relationship to the inviting person"
+      },
+      {
+       "tr": "davet edenin kimlik numarası",
+       "en": "the inviting person’s ID number"
+      },
+      {
+       "tr": "tarih ve imza",
+       "en": "date and signature"
+      }
+     ]
+    },
+    {
+     "k": "bag",
+     "name": {
+      "tr": "Akrabalık belgesi",
+      "en": "Proof of family ties"
+     },
+     "optional": true
+    },
+    {
+     "k": "sponsor",
+     "name": {
+      "tr": "Masraf veya konaklama taahhüdü",
+      "en": "Proof of sponsorship or accommodation"
+     },
+     "note": {
+      "tr": "bazı ülkeler kendi formunu ister",
+      "en": "some countries require their own form"
+     }
+    }
+   ]
+  },
+  "is": {
+   "name": {
+    "tr": "İş",
+    "en": "Business"
+   },
+   "docs": [
+    {
+     "k": "sirkethesap",
+     "name": {
+      "tr": "Şirket hesap dökümü",
+      "en": "Company bank statement"
+     },
+     "note": {
+      "tr": "son 3 ay",
+      "en": "last 3 months"
+     }
+    },
+    {
+     "k": "davet",
+     "name": {
+      "tr": "Karşı şirketin daveti",
+      "en": "Invitation from the host company"
+     },
+     "must": [
+      {
+       "tr": "ziyaretin amacı ve süresi",
+       "en": "purpose and length of the visit"
+      },
+      {
+       "tr": "masrafı hangi tarafın karşılayacağı",
+       "en": "which side covers the costs"
+      }
+     ]
+    },
+    {
+     "k": "gorev",
+     "name": {
+      "tr": "Gönderen şirketin yazısı",
+      "en": "Letter from the sending company"
+     },
+     "note": {
+      "tr": "amaç ve kalış süresi yazmalı",
+      "en": "stating purpose and length of stay"
+     }
+    },
+    {
+     "k": "fuar",
+     "name": {
+      "tr": "Fuar giriş kartı",
+      "en": "Fair entry card"
+     },
+     "optional": true
+    }
+   ]
+  },
+  "kultur": {
+   "name": {
+    "tr": "Kültür etkinliği, konferans",
+    "en": "Culture or conference"
+   },
+   "docs": [
+    {
+     "k": "davet",
+     "name": {
+      "tr": "Düzenleyenin daveti veya sözleşme",
+      "en": "Organiser’s invitation or contract"
+     },
+     "must": [
+      {
+       "tr": "ziyaretin amacı ve süresi",
+       "en": "purpose and length of the stay"
+      },
+      {
+       "tr": "davet edenle başvuranın iş birliği",
+       "en": "how the inviting party and the applicant work together"
+      },
+      {
+       "tr": "masrafı kimin karşılayacağı",
+       "en": "who covers the costs"
+      },
+      {
+       "tr": "imzalayanın görevi ve iletişim bilgisi",
+       "en": "position and contact details of the person signing"
+      },
+      {
+       "tr": "tarih ve imza",
+       "en": "date and signature"
+      }
+     ]
+    }
+   ]
+  },
+  "spor": {
+   "name": {
+    "tr": "Spor etkinliği",
+    "en": "Sports event"
+   },
+   "docs": [
+    {
+     "k": "davet",
+     "name": {
+      "tr": "Kulüp veya federasyon daveti",
+      "en": "Club or federation invitation"
+     },
+     "must": [
+      {
+       "tr": "etkinliğin düzeyi",
+       "en": "level of the event"
+      },
+      {
+       "tr": "ziyaretin amacı ve süresi",
+       "en": "purpose and length of the stay"
+      },
+      {
+       "tr": "davet edenle başvuranın iş birliği",
+       "en": "how the inviting party and the applicant work together"
+      },
+      {
+       "tr": "masrafı kimin karşılayacağı",
+       "en": "who covers the costs"
+      },
+      {
+       "tr": "imzalayanın görevi ve iletişim bilgisi",
+       "en": "position and contact details of the person signing"
+      },
+      {
+       "tr": "tarih ve imza",
+       "en": "date and signature"
+      }
+     ]
+    },
+    {
+     "k": "federasyon",
+     "name": {
+      "tr": "Türkiye’deki kulüp veya federasyon yazısı",
+      "en": "Letter from the Turkish club or federation"
+     }
+    }
+   ]
+  },
+  "egitim": {
+   "name": {
+    "tr": "Eğitim, araştırma programı",
+    "en": "Study or research programme"
+   },
+   "docs": [
+    {
+     "k": "davet",
+     "name": {
+      "tr": "Üniversite veya araştırma merkezi daveti",
+      "en": "University or research centre invitation"
+     },
+     "note": {
+      "tr": "aslı",
+      "en": "original"
+     }
+    },
+    {
+     "k": "ajans",
+     "name": {
+      "tr": "Ulusal Ajans veya TÜBİTAK yazısı",
+      "en": "National Agency or TÜBİTAK letter"
+     },
+     "note": {
+      "tr": "AB programı desteği",
+      "en": "confirming EU programme support"
+     }
+    },
+    {
+     "k": "ogretmen",
+     "name": {
+      "tr": "Öğretmen ve akademisyenler için izin yazısı",
+      "en": "Leave letter for teachers and academics"
+     },
+     "optional": true
+    }
+   ]
+  },
+  "tedavi": {
+   "name": {
+    "tr": "Tedavi",
+    "en": "Medical treatment"
+   },
+   "docs": [
+    {
+     "k": "rapor",
+     "name": {
+      "tr": "Doktor veya hastane raporu",
+      "en": "Medical report"
+     },
+     "note": {
+      "tr": "yaşadığın ülkeden",
+      "en": "from your country of residence"
+     }
+    },
+    {
+     "k": "hastane",
+     "name": {
+      "tr": "Kabul eden hastanenin yazısı",
+      "en": "Letter from the receiving hospital"
+     },
+     "note": {
+      "tr": "tedavi ve ücreti yazmalı",
+      "en": "stating the treatment and its cost"
+     }
+    },
+    {
+     "k": "tedavipara",
+     "name": {
+      "tr": "Tedaviyi ödeyebileceğini gösteren belge",
+      "en": "Proof you can pay for the treatment"
+     }
+    },
+    {
+     "k": "onodeme",
+     "name": {
+      "tr": "Ön ödeme belgesi",
+      "en": "Proof of prepayment"
+     },
+     "optional": true
+    },
+    {
+     "k": "yazisma",
+     "name": {
+      "tr": "Doktor ile hastane yazışması",
+      "en": "Correspondence between doctor and hospital"
+     },
+     "optional": true
+    }
+   ]
+  }
+ },
+ "minor": [
+  {
+   "k": "muvafakat",
+   "name": {
+    "tr": "Noter onaylı muvafakat",
+    "en": "Notarised parental consent"
+   },
+   "note": {
+    "tr": "gelmeyen anne babadan, ya da tek velayet belgesi",
+    "en": "from the parent not travelling, or proof of sole custody"
+   }
+  }
+ ],
+ "foreigner": [
+  {
+   "k": "oturum",
+   "name": {
+    "tr": "Türkiye oturum belgesi",
+    "en": "Proof of residence in Türkiye"
+   },
+   "note": {
+    "tr": "çıkıştan sonra en az 3 ay geçerli",
+    "en": "valid for at least 3 months after departure"
+   }
+  }
+ ]
+}
