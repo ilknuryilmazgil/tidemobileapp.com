@@ -65,7 +65,7 @@ window.I18N = {
   tr: {
     demo: 'Örnek veriyle çalışan demo. Örnek belgeler önceden okunmuştur; yüklediğiniz e-Fatura XML dosyası tarayıcınızda gerçekten okunur, hiçbir yere gönderilmez.',
     demoShort: 'Örnek veriyle çalışan demo', reset: 'Demoyu sıfırla', lang: 'EN',
-    footer: 'Tide Technology örnek çalışması. Firmalar, vergi numaraları ve belgeler örnektir.',
+    footer: 'Tide Tech örnek çalışması. Firmalar, vergi numaraları ve belgeler örnektir.',
     eyebrow: 'Örnek Üretici A.Ş. · Satın alma ve muhasebe',
     h1: 'Gelen belgeleri okuyan, siparişle karşılaştıran sistem',
     lead: 'Fatura, irsaliye ve proforma gelir; sistem bilgileri çıkarır, siparişiniz ve teslim kaydınızla karşılaştırır, farkı gösterir. Siz onaylarsınız, veri Excel’e ya da muhasebe yazılımınıza geçer.',
@@ -110,7 +110,7 @@ window.I18N = {
   en: {
     demo: 'Demo with sample data. Sample documents are pre-read; an e-invoice XML you upload is really parsed in your browser and never sent anywhere.',
     demoShort: 'Demo with sample data', reset: 'Reset demo', lang: 'TR',
-    footer: 'Tide Technology sample project. Companies, tax numbers and documents are fictional.',
+    footer: 'Tide Tech sample project. Companies, tax numbers and documents are fictional.',
     eyebrow: 'Örnek Üretici A.Ş. · Purchasing and accounts',
     h1: 'A system that reads incoming documents and checks them against orders',
     lead: 'Invoices, delivery notes and proformas come in; the system extracts the data, compares it with your order and goods receipt and shows the differences. You approve, and the data goes to Excel or your accounting software.',

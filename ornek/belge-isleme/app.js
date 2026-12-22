@@ -494,7 +494,7 @@
         '    <cac:Item>\n      <cbc:Name>' + l[1] + '</cbc:Name>\n      <cac:SellersItemIdentification><cbc:ID>' + l[0] + '</cbc:ID></cac:SellersItemIdentification>\n    </cac:Item>\n    <cac:Price><cbc:PriceAmount currencyID="TRY">' + l[4].toFixed(2) + '</cbc:PriceAmount></cac:Price>\n  </cac:InvoiceLine>';
     }).join('\n');
     net = r2(net); var vat = r2(net * 0.2), tot = r2(net + vat);
-    var xml = '<?xml version="1.0" encoding="UTF-8"?>\n<!-- Tide Technology belge işleme demosu için ÖRNEK e-Fatura. Firmalar ve numaralar kurgusaldır. -->\n' +
+    var xml = '<?xml version="1.0" encoding="UTF-8"?>\n<!-- Tide Tech belge işleme demosu için ÖRNEK e-Fatura. Firmalar ve numaralar kurgusaldır. -->\n' +
       '<Invoice xmlns="urn:oasis:names:specification:ubl:schema:xsd:Invoice-2" xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2" xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2">\n' +
       '  <cbc:UBLVersionID>2.1</cbc:UBLVersionID>\n  <cbc:CustomizationID>TR1.2</cbc:CustomizationID>\n  <cbc:ProfileID>TICARIFATURA</cbc:ProfileID>\n  <cbc:ID>SEA2026000000093</cbc:ID>\n  <cbc:CopyIndicator>false</cbc:CopyIndicator>\n' +
       '  <cbc:UUID>3f6c2a1e-8b7d-4c19-9e2f-5a0d7b4c6e81</cbc:UUID>\n  <cbc:IssueDate>2026-12-13</cbc:IssueDate>\n  <cbc:InvoiceTypeCode>SATIS</cbc:InvoiceTypeCode>\n  <cbc:DocumentCurrencyCode>TRY</cbc:DocumentCurrencyCode>\n  <cbc:LineCountNumeric>2</cbc:LineCountNumeric>\n' +
@@ -516,7 +516,7 @@
     var h = location.hash || '#/', m;
     document.documentElement.lang = st.lang;
     var y = window.scrollY, same = render.last === h;
-    if (h === '#/' || h === '#') { app.innerHTML = vHome(); document.title = (st.lang === 'tr' ? 'Belge işleme' : 'Document processing') + ' · Tide Technology'; }
+    if (h === '#/' || h === '#') { app.innerHTML = vHome(); document.title = (st.lang === 'tr' ? 'Belge işleme' : 'Document processing') + ' · Tide Tech'; }
     else {
       var main;
       if ((m = /^#\/belge\/([\w-]+)/.exec(h))) main = vDoc(m[1]);
@@ -525,7 +525,7 @@
       else if (h.indexOf('#/rapor') === 0) main = vReport();
       else main = vInbox();
       app.innerHTML = shell(main);
-      document.title = (st.lang === 'tr' ? 'Belge işleme' : 'Document processing') + ' · Tide Technology';
+      document.title = (st.lang === 'tr' ? 'Belge işleme' : 'Document processing') + ' · Tide Tech';
     }
     if (same) window.scrollTo(0, y); else { window.scrollTo(0, 0); var mm = document.getElementById('main'); if (mm && render.last) mm.focus({ preventScroll: true }); }
     render.last = h;

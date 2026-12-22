@@ -273,7 +273,7 @@
   /* ---------- yönlendirme ---------- */
   function render() {
     document.documentElement.lang = st.lang;
-    document.title = t('loginTitle') + ' · Tide Technology';
+    document.title = t('loginTitle') + ' · Tide Tech';
     var h = location.hash || '#/';
     var m;
     if (!st.role || h === '#/') { if (st.role && h === '#/') return go(st.role === 'dealer' ? '#/bayi/urunler' : '#/uretici/siparisler'); app.innerHTML = vLogin(); return; }
