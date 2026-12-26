@@ -27,17 +27,17 @@
     items.forEach(function (el) { el.classList.add('is-in'); });
   }
 
-  // Globlar: sayfa yüklendikten sonra, tarayıcı boşta iken (ilk açılış hızını etkilemez)
-  if (document.querySelector('[data-globe]')) {
-    var addGlobe = function () {
-      if (addGlobe.done) return; addGlobe.done = 1;
+  // Pasaport defteri: sayfa yüklendikten sonra, tarayıcı boşta iken (ilk açılış hızını etkilemez)
+  if (document.querySelector('[data-book]')) {
+    var addBook = function () {
+      if (addBook.done) return; addBook.done = 1;
       var s = document.createElement('script');
-      s.src = 'assets/home/globe.js?v=3'; s.async = true;
+      s.src = 'assets/home/defter.js?v=1'; s.async = true;
       document.body.appendChild(s);
     };
     var idle = window.requestIdleCallback || function (f) { return setTimeout(f, 600); };
-    if (document.readyState === 'complete') idle(addGlobe);
-    else window.addEventListener('load', function () { idle(addGlobe); });
+    if (document.readyState === 'complete') idle(addBook);
+    else window.addEventListener('load', function () { idle(addBook); });
   }
 
   var faqToggle = document.getElementById('faqToggle');
