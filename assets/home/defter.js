@@ -1,10 +1,10 @@
 /* TerraVisa kartı: pasaport defteri. Uygulamadaki defterin ve damgaların küçük hali.
-   Görünür olunca bir damga basar, sayfayı çevirir, yeni sayfaları doldurur ve durur. Dokununca bir damga basar. */
+   Görünür olunca bir damga basar, sayfayı çevirir, yeni sayfaları doldurur ve durur. Dokununca bir damga basar.
+   Site sahibinin kararı: telefonda "animasyonları azalt" açıkken de aynı hareket oynar; hareket kısa ve kendiliğinden durur. */
 (function () {
   var book = document.querySelector('[data-book]');
   if (!book || !book.animate) return;
   var DIR = 'assets/home/tv-defter/';
-  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var pages = [book.querySelector('.bk-top'), book.querySelector('.bk-bot')];
   var tool = book.querySelector('.bk-tool');
   // İlk iki sayfa HTML'de dolu: İtalya, Japonya. Sıra buradan sürer.
@@ -27,7 +27,6 @@
     var front = bottom.cloneNode(true);
     leaf.className = 'bk-leaf'; front.className = 'bk-page bk-face'; back.className = 'bk-page bk-face bk-back';
     leaf.appendChild(front); leaf.appendChild(back);
-    if (reduce) { pages[0].textContent = ''; bottom.textContent = ''; return Promise.resolve(); }
     book.insertBefore(leaf, tool);
     bottom.textContent = '';
     return done(leaf.animate([{ transform: 'rotateX(0deg)' }, { transform: 'rotateX(180deg)' }], { duration: 900, easing: 'cubic-bezier(.45,.05,.3,1)', fill: 'forwards' }))
@@ -37,7 +36,6 @@
   function press() {
     var s = SLOTS[slot], page = pages[s[0]], el = ready;
     el.classList.add('is-' + s[1]);
-    if (reduce) { page.appendChild(el); return Promise.resolve(); }
     el.style.opacity = 0; page.appendChild(el);
     // Damganın tabanı baskının ortasına gelir (alet görselinde taban merkezi: %50, %71)
     var cx = page.offsetLeft + el.offsetLeft + el.offsetWidth / 2, cy = page.offsetTop + el.offsetTop + el.offsetHeight / 2;
@@ -72,7 +70,7 @@
   }
   function plan(ms) {
     clearTimeout(timer);
-    if (reduce || !visible || left <= 0) return;
+    if (!visible || left <= 0) return;
     timer = setTimeout(function () { if (document.hidden) { plan(1500); return; } left--; step(); }, ms);
   }
 

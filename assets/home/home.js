@@ -32,7 +32,7 @@
     var addBook = function () {
       if (addBook.done) return; addBook.done = 1;
       var s = document.createElement('script');
-      s.src = 'assets/home/defter.js?v=1'; s.async = true;
+      s.src = 'assets/home/defter.js?v=2'; s.async = true;
       document.body.appendChild(s);
     };
     var idle = window.requestIdleCallback || function (f) { return setTimeout(f, 600); };
